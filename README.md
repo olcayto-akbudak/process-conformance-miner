@@ -1,5 +1,7 @@
 # Süreç Uygunluk ve Varyant Analizi
 
+[![Verify](https://github.com/olcayto-akbudak/process-conformance-miner/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/olcayto-akbudak/process-conformance-miner/actions/workflows/ci.yml)
+
 **Depo adı:** `process-conformance-miner` · Python 3.12+ · bağımsız çalışır · dış paket gerekmez.
 
 İşlem günlüklerinin zorunlu süreç adımlarını atlayıp atlamadığını açıklamalı biçimde ölçmek.
@@ -61,3 +63,8 @@ Kendi hesabınıza taşırken `olcayto-akbudak` alanını değiştirin. Hesap bi
 ## Depo yerleşimi
 
 GitHub sürümü dosyaları depo kökünde tutar; `app.py` alan motorunu ve CLI girişini içerir. `test_core.py` doğrudan bu modülü test eder. Belgeler ve örnek veriler aynı kökte yer alır.
+
+## İlgili çalışmalar
+
+- [Satın alma–ödeme süreç madenciliği](https://github.com/olcayto-akbudak/p2p-surec-madenciligi)
+- [Ödeme ve fatura mutabakatı](https://github.com/olcayto-akbudak/payment-ledger-reconciliation)
